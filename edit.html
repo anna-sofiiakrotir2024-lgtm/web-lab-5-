@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Edit Insect</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="edit.js"></script> <!-- Тільки edit.js -->
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="index.html">My Zoo</a>
+    <a href="index.html">My Insects</a>
+    <a href="edit.html" class="active">Edit Insect</a>
+  </nav>
+
+  <main style="padding: 20px;">
+    <h2>Edit Insect</h2>
+    <form id="editForm">
+      <input type="hidden" id="index"> <!-- Індекс комахи -->
+      <label>Name:</label>
+      <input type="text" id="name" required>
+
+      <label>Image URL:</label>
+      <input type="url" id="img" required>
+
+      <label>Description:</label>
+      <textarea id="desc" required></textarea>
+
+      <label>Weight (mg):</label>
+      <input type="number" id="weight" min="1" required>
+
+      <button type="submit" class="btn blue">Save</button>
+    </form>
+  </main>
+
+</body>
+</html>
